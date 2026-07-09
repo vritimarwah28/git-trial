@@ -1,2 +1,4 @@
 this is 1st file.
 addd another file to the folder and commit it
+addd another file to the folder and commit it
+addd another file to the folder and commit it
